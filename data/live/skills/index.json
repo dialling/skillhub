@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T13:15:14.684Z",
-  "total": 12725,
+  "updatedAt": "2026-12-09T00:43:15.210Z",
+  "total": 12735,
   "shards": {
     "collections": {
-      "count": 5837,
-      "bytes": 1667011
+      "count": 5839,
+      "bytes": 1667609
     },
     "security": {
       "count": 1204,
@@ -15,12 +15,12 @@
       "bytes": 479444
     },
     "design": {
-      "count": 841,
-      "bytes": 235172
+      "count": 842,
+      "bytes": 235428
     },
     "cloud": {
-      "count": 1348,
-      "bytes": 369385
+      "count": 1355,
+      "bytes": 371435
     },
     "tooling": {
       "count": 555,
