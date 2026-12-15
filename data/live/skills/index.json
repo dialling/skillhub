@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-14T17:27:59.762Z",
-  "total": 13202,
+  "updatedAt": "2026-12-15T11:27:53.335Z",
+  "total": 13248,
   "shards": {
     "collections": {
-      "count": 6264,
-      "bytes": 1798585
+      "count": 6294,
+      "bytes": 1807052
     },
     "security": {
       "count": 1205,
       "bytes": 351794
     },
     "coding": {
-      "count": 1738,
-      "bytes": 479868
+      "count": 1750,
+      "bytes": 483070
     },
     "design": {
       "count": 866,
       "bytes": 242168
     },
     "cloud": {
-      "count": 1367,
-      "bytes": 375629
+      "count": 1370,
+      "bytes": 376530
     },
     "tooling": {
       "count": 556,
@@ -31,8 +31,8 @@
       "bytes": 93032
     },
     "research": {
-      "count": 503,
-      "bytes": 141477
+      "count": 504,
+      "bytes": 141774
     },
     "docs": {
       "count": 397,
