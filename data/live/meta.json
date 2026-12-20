@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T08:11:34.677Z",
+  "updatedAt": "2026-12-20T18:22:55.959Z",
   "date": "2026-12-20",
   "repos": 147,
   "fetched": 146,
   "failed": 1,
-  "appended": 146,
-  "corrected": 0,
+  "appended": 0,
+  "corrected": 121,
   "tracked": 147,
   "maxDays": 97,
   "growthRows": {
