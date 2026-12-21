@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T08:57:42.974Z",
-  "total": 13589,
+  "updatedAt": "2026-12-21T22:05:59.872Z",
+  "total": 13605,
   "shards": {
     "collections": {
-      "count": 6600,
-      "bytes": 1898724
+      "count": 6616,
+      "bytes": 1903871
     },
     "security": {
       "count": 1208,
