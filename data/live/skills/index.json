@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T20:00:55.010Z",
-  "total": 13670,
+  "updatedAt": "2026-12-25T09:02:24.079Z",
+  "total": 13668,
   "shards": {
     "collections": {
       "count": 6662,
@@ -11,8 +11,8 @@
       "bytes": 352681
     },
     "coding": {
-      "count": 1770,
-      "bytes": 488581
+      "count": 1767,
+      "bytes": 487797
     },
     "design": {
       "count": 892,
@@ -31,8 +31,8 @@
       "bytes": 96193
     },
     "research": {
-      "count": 504,
-      "bytes": 141739
+      "count": 505,
+      "bytes": 142108
     },
     "docs": {
       "count": 397,
